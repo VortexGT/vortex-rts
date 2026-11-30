@@ -165,6 +165,21 @@
         "index.png",
         "loader.60cc5ae9de1ed1f2.js"
       ]
+    },
+    {
+      "build": "6af70ce23f7c",
+      "time": 1796083177,
+      "files": [
+        "boot.e3be0f64d5cf9ed5.js",
+        "game.75f1921ea6b9a52d.pck",
+        "index.apple-touch-icon.png",
+        "index.c7b3054142.audio.position.worklet.js",
+        "index.c7b3054142.audio.worklet.js",
+        "index.c7b3054142.wasm",
+        "index.icon.png",
+        "index.png",
+        "loader.60cc5ae9de1ed1f2.js"
+      ]
     }
   ]
 }
