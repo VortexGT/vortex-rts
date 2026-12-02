@@ -2,126 +2,6 @@
   "retentionHours": 24,
   "releases": [
     {
-      "build": "6af70ce23f7c",
-      "time": 1796083177,
-      "files": [
-        "boot.e3be0f64d5cf9ed5.js",
-        "game.75f1921ea6b9a52d.pck",
-        "index.apple-touch-icon.png",
-        "index.c7b3054142.audio.position.worklet.js",
-        "index.c7b3054142.audio.worklet.js",
-        "index.c7b3054142.wasm",
-        "index.icon.png",
-        "index.png",
-        "loader.60cc5ae9de1ed1f2.js"
-      ]
-    },
-    {
-      "build": "59cf72d6667b",
-      "time": 1796085039,
-      "files": [
-        "boot.e3be0f64d5cf9ed5.js",
-        "game.cbcd5275f4d863dd.pck",
-        "index.apple-touch-icon.png",
-        "index.c7b3054142.audio.position.worklet.js",
-        "index.c7b3054142.audio.worklet.js",
-        "index.c7b3054142.wasm",
-        "index.icon.png",
-        "index.png",
-        "loader.60cc5ae9de1ed1f2.js"
-      ]
-    },
-    {
-      "build": "987af8131258",
-      "time": 1796087357,
-      "files": [
-        "boot.e3be0f64d5cf9ed5.js",
-        "game.723213ace8d74a89.pck",
-        "index.apple-touch-icon.png",
-        "index.c7b3054142.audio.position.worklet.js",
-        "index.c7b3054142.audio.worklet.js",
-        "index.c7b3054142.wasm",
-        "index.icon.png",
-        "index.png",
-        "loader.60cc5ae9de1ed1f2.js"
-      ]
-    },
-    {
-      "build": "4e5e8ac3f0b5",
-      "time": 1796088188,
-      "files": [
-        "boot.e3be0f64d5cf9ed5.js",
-        "game.1ed89649f03283e7.pck",
-        "index.apple-touch-icon.png",
-        "index.c7b3054142.audio.position.worklet.js",
-        "index.c7b3054142.audio.worklet.js",
-        "index.c7b3054142.wasm",
-        "index.icon.png",
-        "index.png",
-        "loader.60cc5ae9de1ed1f2.js"
-      ]
-    },
-    {
-      "build": "21a8b40998a6",
-      "time": 1796100047,
-      "files": [
-        "boot.e3be0f64d5cf9ed5.js",
-        "game.1cb3cca95a769707.pck",
-        "index.apple-touch-icon.png",
-        "index.c7b3054142.audio.position.worklet.js",
-        "index.c7b3054142.audio.worklet.js",
-        "index.c7b3054142.wasm",
-        "index.icon.png",
-        "index.png",
-        "loader.60cc5ae9de1ed1f2.js"
-      ]
-    },
-    {
-      "build": "8b04f228ae43",
-      "time": 1796101330,
-      "files": [
-        "boot.e3be0f64d5cf9ed5.js",
-        "game.7996ad11596571b5.pck",
-        "index.apple-touch-icon.png",
-        "index.c7b3054142.audio.position.worklet.js",
-        "index.c7b3054142.audio.worklet.js",
-        "index.c7b3054142.wasm",
-        "index.icon.png",
-        "index.png",
-        "loader.60cc5ae9de1ed1f2.js"
-      ]
-    },
-    {
-      "build": "7d206d2a98cf",
-      "time": 1796138305,
-      "files": [
-        "boot.e3be0f64d5cf9ed5.js",
-        "game.bb10e6ce8a91ece1.pck",
-        "index.apple-touch-icon.png",
-        "index.c7b3054142.audio.position.worklet.js",
-        "index.c7b3054142.audio.worklet.js",
-        "index.c7b3054142.wasm",
-        "index.icon.png",
-        "index.png",
-        "loader.60cc5ae9de1ed1f2.js"
-      ]
-    },
-    {
-      "build": "64687795bb12",
-      "time": 1796147580,
-      "files": [
-        "boot.e3be0f64d5cf9ed5.js",
-        "game.8ba80eec99b3b38a.pck",
-        "index.apple-touch-icon.png",
-        "index.c7b3054142.audio.position.worklet.js",
-        "index.c7b3054142.audio.worklet.js",
-        "index.c7b3054142.wasm",
-        "index.icon.png",
-        "index.png",
-        "loader.60cc5ae9de1ed1f2.js"
-      ]
-    },
-    {
       "build": "59531a7e76da",
       "time": 1796157826,
       "files": [
@@ -142,6 +22,21 @@
       "files": [
         "boot.e3be0f64d5cf9ed5.js",
         "game.8c49485f7342589f.pck",
+        "index.apple-touch-icon.png",
+        "index.c7b3054142.audio.position.worklet.js",
+        "index.c7b3054142.audio.worklet.js",
+        "index.c7b3054142.wasm",
+        "index.icon.png",
+        "index.png",
+        "loader.60cc5ae9de1ed1f2.js"
+      ]
+    },
+    {
+      "build": "cab732f5f44f",
+      "time": 1796237963,
+      "files": [
+        "boot.e3be0f64d5cf9ed5.js",
+        "game.8223e8bb05f3d0ea.pck",
         "index.apple-touch-icon.png",
         "index.c7b3054142.audio.position.worklet.js",
         "index.c7b3054142.audio.worklet.js",
