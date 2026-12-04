@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#120F0D">
+  <title>Vortex RTS — Pickaxe sounds</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #120F0D;
+      color: #F0E6D0;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    body {
+      padding: 20px 16px calc(28px + env(safe-area-inset-bottom));
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.35rem;
+      font-weight: normal;
+      letter-spacing: 0.04em;
+      color: #D9A640;
+      text-align: center;
+      margin: 8px 0 6px;
+    }
+    p {
+      text-align: center;
+      color: #C4B089;
+      font-size: 0.95rem;
+      line-height: 1.4;
+      margin: 0 0 20px;
+    }
+    button {
+      display: block;
+      width: 100%;
+      min-height: 72px;
+      margin: 0 0 12px;
+      padding: 14px 16px;
+      border: 3px solid #735C2E;
+      border-radius: 8px;
+      background: #40382E;
+      color: #F0E6D0;
+      font: inherit;
+      font-size: 1.15rem;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+      cursor: pointer;
+    }
+    button .sub {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.8rem;
+      color: #C4B089;
+    }
+    button.playing {
+      background: #D9A640;
+      color: #120F0D;
+      border-color: #D9A640;
+    }
+    button.playing .sub { color: #40382E; }
+    button:active { filter: brightness(1.15); }
+  </style>
+</head>
+<body>
+  <h1>Pickaxe sound test</h1>
+  <p>Tap a button to play. Tap again to stop. First tap also unlocks sound on a phone.</p>
+  <button type="button" data-src="pick_4d.mp3?v=d604ebb4bcdc">Original 4d<span class="sub">the current short hit</span></button>
+  <button type="button" data-src="pick_4d_ring.mp3?v=d604ebb4bcdc">New 4d, stronger ring<span class="sub">compare this with Original 4d</span></button>
+  <button type="button" data-src="pick_4.mp3?v=d604ebb4bcdc">4<span class="sub">for comparison</span></button>
+  <button type="button" data-src="pick_4b.mp3?v=d604ebb4bcdc">4b<span class="sub">for comparison</span></button>
+  <button type="button" data-src="pick_4c.mp3?v=d604ebb4bcdc">4c<span class="sub">for comparison</span></button>
+  <script>
+    var audio = new Audio();
+    var current = null;
+    function stop() {
+      audio.pause();
+      audio.removeAttribute("src");
+      if (current) current.classList.remove("playing");
+      current = null;
+    }
+    document.querySelectorAll("button[data-src]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (current === btn) { stop(); return; }
+        stop();
+        audio.src = btn.getAttribute("data-src");
+        audio.play().catch(function () {});
+        btn.classList.add("playing");
+        current = btn;
+      });
+    });
+    audio.addEventListener("ended", stop);
+  </script>
+</body>
+</html>
